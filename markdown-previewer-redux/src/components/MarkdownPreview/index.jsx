@@ -42,7 +42,7 @@ function MarkdownPreview() {
 
         <footer className="mt-1 flex-wrap align-items-center py-3 my-4">
         
-          <a href="https://github.com/slckcskn/Kodluyoruz-Redux" className="nav-link px-2 text-white"><img src='../github-circle-32.png' alt='github logo' width={40} /></a>
+          <a href="https://github.com/slckcskn/Kodluyoruz-Redux/tree/main/markdown-previewer-redux" className="nav-link px-2 text-white"><img src='../../github-circle-32.png' alt='github logo' width={40} /></a>
         
         </footer>
 
