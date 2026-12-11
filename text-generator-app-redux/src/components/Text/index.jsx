@@ -32,7 +32,7 @@ function Text() {
         <div className="col-6 mx-auto inputDiv">
           <h1>Text Generator Redux</h1>
           <a href='https://github.com/slckcskn/Kodluyoruz-Redux'>
-            <img className='me-1 icon mt-2 mb-4' src='./public/GitHub-logo.png' alt='github logo' width={24} />
+            <img className='me-1 icon mt-2 mb-4' src='./GitHub-logo.png' alt='github logo' width={24} />
           </a>
 
 
