@@ -6,7 +6,7 @@ function Footer() {
     <div className='footer'>
       <p className='footer-text'>© 2025 Memory Card Game</p>
       <a 
-        href="https://github.com/slckcskn/Kodluyoruz-Redux" 
+        href="https://github.com/slckcskn/Kodluyoruz-Redux/tree/main/memory-game-redux" 
         className='github-link' 
         title='GitHub'
         target='_blank' 
